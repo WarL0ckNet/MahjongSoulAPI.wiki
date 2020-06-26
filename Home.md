@@ -1,3 +1,3 @@
 Welcome to the MahjongSoulAPI wiki!
 
-[MahjongSoul protocol documentation](../src/branch/master/liqi.md)
+[MahjongSoul protocol documentation](../blob/master/liqi.md)
